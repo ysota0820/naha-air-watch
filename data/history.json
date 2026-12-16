@@ -4420,5 +4420,16 @@
   "trip": "片道",
   "basis": "route",
   "source": "sky-budget"
+ },
+ {
+  "date": "2026-12-17",
+  "airline": "スターラックス航空",
+  "origin": "OKA",
+  "destination": "SFO",
+  "price": 134200,
+  "tax": "税別",
+  "trip": "往復",
+  "basis": "route",
+  "source": "TRAICY"
  }
 ]
