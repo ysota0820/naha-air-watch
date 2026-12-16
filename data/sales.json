@@ -998,5 +998,47 @@
    "https://sky-budget.com/2026/12/05/solaseed-air-sale-2026/"
   ],
   "notified_at": "2026-12-05T10:44+09:00"
+ },
+ {
+  "key": [
+   "イースター航空",
+   "OKA",
+   "ICN",
+   3990,
+   false
+  ],
+  "airline": "イースター航空",
+  "origin": "OKA",
+  "destination": "ICN",
+  "price": 3990,
+  "rank": "即買い",
+  "booking_start": "2026-12-16T10:00",
+  "booking_end": "2026-12-22T23:59",
+  "urls": [
+   "https://sky-budget.com/2026/12/16/eastar-jet-sale-dec2026-2/",
+   "https://dsk.ne.jp/news/eastarjet_sale_20261216.html"
+  ],
+  "notified_at": "2026-12-16T11:54+09:00"
+ },
+ {
+  "key": [
+   "イースター航空",
+   "OKA",
+   "PUS",
+   3500,
+   false
+  ],
+  "airline": "イースター航空",
+  "origin": "OKA",
+  "destination": "PUS",
+  "price": 3500,
+  "rank": "即買い",
+  "booking_start": "2026-12-16T10:00",
+  "booking_end": "2026-12-22T23:59",
+  "urls": [
+   "https://sky-budget.com/2026/12/16/eastar-jet-sale-dec2026-2/",
+   "https://dsk.ne.jp/news/eastarjet_sale_20261216.html"
+  ],
+  "notified_at": "2026-12-16T11:54+09:00"
  }
 ]
