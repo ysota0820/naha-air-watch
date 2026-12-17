@@ -4431,5 +4431,27 @@
   "trip": "往復",
   "basis": "route",
   "source": "TRAICY"
+ },
+ {
+  "date": "2026-12-18",
+  "airline": "ジェットスター",
+  "origin": "OKA",
+  "destination": "NRT",
+  "price": 5990,
+  "tax": "税別",
+  "trip": "片道",
+  "basis": "route",
+  "source": "LCCjp"
+ },
+ {
+  "date": "2026-12-18",
+  "airline": "ジェットスター",
+  "origin": "OKA",
+  "destination": "KIX",
+  "price": 5890,
+  "tax": "税別",
+  "trip": "片道",
+  "basis": "route",
+  "source": "LCCjp"
  }
 ]
