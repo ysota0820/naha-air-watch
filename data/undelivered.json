@@ -1,1 +1,52 @@
-[]
+[
+ {
+  "airline": "チャイナエアライン",
+  "airline_type": "大手",
+  "origin": "OKA",
+  "destination": "全路線",
+  "price": 64100,
+  "currency": "JPY",
+  "tax": "不明",
+  "trip": "片道",
+  "basis": "from",
+  "product": "航空券",
+  "sale_name": "HOLIDAY SUPER SALE",
+  "booking_start": "2026-12-28T00:00",
+  "booking_end": "2027-01-11T23:59",
+  "travel_start": "2027-01-01",
+  "travel_end": "2027-06-30",
+  "excluded_periods": [],
+  "peak_flags": {
+   "gw": null,
+   "obon": false,
+   "nenmatsu": false
+  },
+  "member_only": false,
+  "presale": false,
+  "conditions": [
+   "ベーシック運賃（予約クラスD・E・H・N）が対象",
+   "コードシェア便は対象外",
+   "他のキャンペーン、割引、クーポンとの併用不可",
+   "燃油サーチャージ、ピークサーチャージ、航空保険料、空港税、国際観光旅客税などは別途必要"
+  ],
+  "from_prices": [
+   {
+    "area": "国際",
+    "price": 64100
+   }
+  ],
+  "urls": [
+   "https://dsk.ne.jp/news/china_airlines_sale_20261228.html"
+  ],
+  "sources": [
+   "LCCjp"
+  ],
+  "official_url": null,
+  "note": null,
+  "rank": "全路線",
+  "reason": "チャイナエアラインのセール（国際64,100円〜）。那覇路線それぞれの価格は記事に記載なし→ 公式サイトで要確認",
+  "effective_price": null,
+  "category": null,
+  "peaks_hit": []
+ }
+]
