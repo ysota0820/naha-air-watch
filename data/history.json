@@ -4607,5 +4607,16 @@
   "trip": "片道",
   "basis": "route",
   "source": "sky-budget"
+ },
+ {
+  "date": "2026-12-29",
+  "airline": "イースター航空",
+  "origin": "OKA",
+  "destination": "PUS",
+  "price": 3500,
+  "tax": "税別",
+  "trip": "片道",
+  "basis": "route",
+  "source": "LCCjp"
  }
 ]
