@@ -4651,5 +4651,16 @@
   "trip": "片道",
   "basis": "route",
   "source": "sky-budget"
+ },
+ {
+  "date": "2027-01-02",
+  "airline": "HIS",
+  "origin": "OKA",
+  "destination": "NRT",
+  "price": 27800,
+  "tax": "不明",
+  "trip": "往復",
+  "basis": "route",
+  "source": "TRAICY"
  }
 ]
